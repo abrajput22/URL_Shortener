@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Shortener</title>
+    <link rel="stylesheet" href="url.css"> 
+</head>
+<body>
+    <div class="container">
+        <h2>URL Shortener</h2>
+        <form  id="shorten-form" action="/" method="POST">
+            <div>
+            <label for="url">Enter URL:</label>
+            <input type="url" id="original-url" name="url" required>
+        </div>
+        <div>
+            <label for="shortcode">Shortened Name:</label>
+            <input type="text" id="short-name" name="shortcode" required>
+        </div>
+            <button type="submit" id="btn">Shorten URL</button>
+        </form>
+        <h2>shortned-url</h2><br>
+        <ul id="shortend-urls">
+            
+            <% for (let code of links) { %>
+                <a href="/<%= code.shortcode %>" target="_blank"><%= req.hostname %>/<%= code.shortcode %></a> - 
+                <%= code.url.length > 30 ? code.url.substring(0, 30) + "..." : code.url %><br>
+            <% } %>
+            
+ 
+        </ul>
+    </div>
+    <script src="url.js"></script>
+</body>
+</html>

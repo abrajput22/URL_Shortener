@@ -1,0 +1,29 @@
+{
+    "name": "url-shortener",
+    "version": "1.0.0",
+    "description": "A URL shortening service built with Express.js and MongoDB",
+    "main": "url_server.js",
+    "type": "module",
+    "scripts": {
+        "start": "node url_server.js",
+        "dev": "nodemon url_server.js"
+    },
+    "keywords": [
+        "url-shortener",
+        "express",
+        "mongodb",
+        "nodejs"
+    ],
+    "author": "abrajput22",
+    "license": "MIT",
+    "dependencies": {
+        "express": "^4.18.2",
+        "dotenv": "^16.3.1",
+        "ejs": "^3.1.9",
+        "mongoose": "^7.5.0",
+        "nanoid": "^3.3.6"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.1"
+    }
+}
